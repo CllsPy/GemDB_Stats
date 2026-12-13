@@ -12,6 +12,7 @@ All notable changes to GemDB Stats are recorded here. The format follows
 
 - When "Hide statistics with no data" is on, a bar above the statistics table
   says how many statistics it hides, with a "Show all" button to turn it off.
+  ([#20](https://github.com/GemTalk/GemDB_Stats/pull/20))
 
 ## [1.1.1] - 2026-10-07
 
