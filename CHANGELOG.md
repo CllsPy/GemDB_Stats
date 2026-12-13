@@ -13,6 +13,7 @@ All notable changes to GemDB Stats are recorded here. The format follows
 - Opening a file that isn't a statmon file, such as a PDF, says "Not a statmon
   file: it is not text." It failed with "Missing extension byte (at offset
   11)."
+  ([#19](https://github.com/GemTalk/GemDB_Stats/pull/19))
 
 ## [1.1.1] - 2026-10-07
 
